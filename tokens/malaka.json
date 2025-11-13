@@ -1,0 +1,14 @@
+{
+  "chainId": 101,
+  "address": "B1pbxuD6SYtU7VRmHaAAgzs8VEGFEQvphuTy37x9bonk",
+  "symbol": "MALAKA",
+  "name": "Malaka Token",
+  "decimals": 9,
+  "logoURI": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/malaka-token/main/assets/logo.png",
+  "tags": ["meme", "community"],
+  "extensions": {
+    "twitter": "https://x.com/MalakaToken",
+    "telegram": "https://t.me/MALAKATOKEN",
+    "description": "Born in Greece, powered by chaos, fueled by NesCafe frappes, Ouzo and octopus. $MALAKA is the token for every self-aware fool who can laugh at themselves while chasing moonshots. No roadmap, no promises, just vibes and community. Because deep down, we're all a bit of a malaka."
+  }
+}
